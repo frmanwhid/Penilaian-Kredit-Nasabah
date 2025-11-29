@@ -1,0 +1,114 @@
+/* Minimalis theme */
+body{background:#f6f7fb;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+.navbar-brand{font-weight:700}
+.card{border-radius:12px}
+.btn-outline-primary{border-radius:8px}
+
+
+/* subtle shadows */
+.shadow-sm{box-shadow:0 3px 8px rgba(18,38,63,0.06)}
+
+
+/* forms */
+.form-control, .form-select{border-radius:8px}
+
+
+/* small screens tweak */
+@media (max-width:576px){
+.container{padding-left:12px;padding-right:12px}
+}
+
+/* ====== GLOBAL ====== */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Prevent horizontal scroll */
+* {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Card improvements */
+.card {
+    width: 100%;
+}
+
+/* ====== TABLE RESPONSIVE ====== */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile table alignment */
+@media (max-width: 576px) {
+    table thead {
+        display: none;
+    }
+    table, table tbody, table tr, table td {
+        display: block;
+        width: 100%;
+    }
+    table tr {
+        margin-bottom: 1rem;
+        background: #fff;
+        border-radius: 8px;
+        padding: 10px;
+        border: 1px solid #eee;
+    }
+    table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+    table td::before {
+        content: attr(data-label);
+        text-align: left;
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        font-weight: bold;
+    }
+}
+
+/* For form responsiveness */
+@media (max-width: 576px) {
+    .row .col-sm-4,
+    .row .col-sm-8 {
+        width: 100% !important;
+        text-align: left !important;
+    }
+}
+
+/* Button spacing on mobile */
+@media (max-width: 576px) {
+    .d-flex.gap-2 {
+        flex-direction: column;
+    }
+}
+
+/* Pastikan warna teks nav putih */
+.navbar-dark .navbar-nav .nav-link,
+.navbar-dark .navbar-brand {
+    color: #ffffff !important;
+}
+
+/* Warna hover */
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #f0f0f0 !important;
+}
+
+/* Warna icon hamburger */
+.navbar-dark .navbar-toggler-icon {
+    filter: brightness(0) invert(1) !important;
+}
+/* Warna khusus untuk logout */
+.navbar-dark .navbar-nav .nav-link.logout-link {
+    color: #ff4d4d !important;
+    font-weight: 600;
+}
+
+/* Hover lebih gelap */
+.navbar-dark .navbar-nav .nav-link.logout-link:hover {
+    color: #b30000 !important;
+}
